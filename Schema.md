@@ -53,3 +53,36 @@
 | title      | string  |   | must be null if body is null                               |
 | body       | text    |   |                                                            |
 
+## Table: Comments
+
+| field name | type    |   | conditions                    |
+|------------|---------|---|-------------------------------|
+| id         | integer |   | primary key, unique, non-null |
+| user_id    | integer |   | non-null                      |
+| review_id  | integer |   | non-null                      |
+| body       | text    |   | non-null                      |
+
+## Table: Likes
+
+| field name | type    |   | conditions                    |
+|------------|---------|---|-------------------------------|
+| id         | integer |   | primary key, unique, non-null |
+| user_id    | integer |   | non-null                      |
+| review_id  | integer |   | non-null                      |
+
+## Table: Lists
+
+| field name | type    |   | conditions                    |
+|------------|---------|---|-------------------------------|
+| id         | integer |   | primary key, unique, non-null |
+| user_id    | integer |   | non-null                      |
+| body       | integer |   |                               |
+
+## Table: List Elements
+
+| field name | type    |   | conditions                    |
+|------------|---------|---|-------------------------------|
+| id         | integer |   | primary key, unique, non-null |
+| list_id    | integer |   | non-null                      |
+| film_id    | integer |   | non-null                      |
+
