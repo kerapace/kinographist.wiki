@@ -1,0 +1,55 @@
+## Table: Users
+
+| field name      | type    |   | conditions                    |
+|-----------------|---------|---|-------------------------------|
+| id              | integer |   | primary key, unique, non-null |
+| username        | string  |   | unique, non-null              |
+| email           | string  |   | unique, non-null              |
+| password_digest | string  |   | non-null                      |
+| session_token   | string  |   | non-null                      |
+
+## Table: Films
+
+| field name   | type    |   | conditions                    |
+|--------------|---------|---|-------------------------------|
+| id           | integer |   | primary key, unique, non-null |
+| title        | string  |   | non-null                      |
+| release_date | date    |   |                               |
+| release_year | integer |   |                               |
+| blurb        | text    |   |                               |
+| studio       | string  |   |                               |
+| languages    | string  |   |                               |
+| country      | string  |   |                               |
+
+## Table: People
+
+| field name | type    |   | conditions                    |
+|------------|---------|---|-------------------------------|
+| id         | integer |   | primary key, unique, non-null |
+| name       | string  |   | non-null                      |
+| birth_date | date    |   |                               |
+| death_date | date    |   |                               |
+| birthplace | string  |   |                               |
+| blurb      | text    |   |                               |
+
+## Table: Film Crew
+
+| field name | type     |   | conditions                                             |
+|------------|----------|---|--------------------------------------------------------|
+| id         | integer  |   | primary key, unique, non-null                          |
+| film_id    | integer  |   | foreign key, non-null                                  |
+| person_id  | integer  |   | foreign key, non-null                                  |
+| position   | string   |   | non-null, can be "actor", "director", "producer", etc. |
+| role       | string   |   | should only be non-null if position = 'actor'          |
+
+## Table: Reviews
+
+| field name | type    |   | conditions                                                 |
+|------------|---------|---|------------------------------------------------------------|
+| id         | integer |   | primary key, unique, non-null                              |
+| film_id    | integer |   | foreign key, non-null                                      |
+| user_id    | integer |   | foreign key, non-null, [film_id, user_id] should be unique |
+| rating     | float   |   |                                                            |
+| title      | string  |   | must be null if body is null                               |
+| body       | text    |   |                                                            |
+
