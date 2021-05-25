@@ -80,9 +80,11 @@
 
 ## Table: List Elements
 
-| field name | type    |   | conditions                    |
-|------------|---------|---|-------------------------------|
-| id         | integer |   | primary key, unique, non-null |
-| list_id    | integer |   | non-null                      |
-| film_id    | integer |   | non-null                      |
+| field name | type    |   | conditions                               |
+|------------|---------|---|------------------------------------------|
+| id         | integer |   | primary key, unique, non-null            |
+| ord        | integer |   | non-null, [list_id, ord] must be unique  |
+| list_id    | integer |   | non-null                                 |
+| film_id    | integer |   | non-null                                 |
+| body       | string  |   |                                          |
 
