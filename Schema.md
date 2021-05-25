@@ -64,11 +64,11 @@
 
 ## Table: Likes
 
-| field name | type    |   | conditions                    |
-|------------|---------|---|-------------------------------|
-| id         | integer |   | primary key, unique, non-null |
-| user_id    | integer |   | non-null                      |
-| review_id  | integer |   | non-null                      |
+| field name | type    |   | conditions                                    |
+|------------|---------|---|-----------------------------------------------|
+| id         | integer |   | primary key, unique, non-null                 |
+| user_id    | integer |   | non-null                                      |
+| review_id  | integer |   | non-null, [user_id, review_id] must be unique |
 
 ## Table: Lists
 
