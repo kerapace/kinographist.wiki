@@ -76,6 +76,7 @@
 | field name | type    |   | conditions                    |
 |------------|---------|---|-------------------------------|
 | id         | integer |   | primary key, unique, non-null |
+| title      | string  |   | non-null                      |
 | user_id    | integer |   | non-null                      |
 | body       | integer |   |                               |
 
