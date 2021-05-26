@@ -14,7 +14,6 @@
 |--------------|---------|---|-------------------------------|
 | id           | integer |   | primary key, unique, non-null |
 | title        | string  |   | non-null                      |
-| release_date | date    |   |                               |
 | release_year | integer |   |                               |
 | blurb        | text    |   |                               |
 | studio       | string  |   |                               |
@@ -50,6 +49,8 @@
 | film_id    | integer |   | foreign key, non-null                                      |
 | user_id    | integer |   | foreign key, non-null, [film_id, user_id] should be unique |
 | rating     | float   |   |                                                            |
+| watched    | boolean |   | must be true if rating / liked / body is non-null          |
+| liked      | boolean |   |                                                            |
 | title      | string  |   | must be null if body is null                               |
 | body       | text    |   |                                                            |
 
