@@ -87,5 +87,4 @@
 | ord        | integer |   | non-null, [list_id, ord] must be unique  |
 | list_id    | integer |   | non-null                                 |
 | film_id    | integer |   | non-null                                 |
-| body       | string  |   |                                          |
 
