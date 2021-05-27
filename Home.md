@@ -3,6 +3,14 @@ Welcome to the kinographist wiki!
 ## kinographist
 Kinographist is an attempt at cloning most of the base features of Letterboxd, a social film discovery site that allows users to catalog, rate, and review their watched and liked films.
 
+* [MVP List](https://github.com/kerapace/kinographist/wiki/MVP-List)
+
+* [Database Schema](https://github.com/kerapace/kinographist/wiki/Schema)
+
+* [Sample State Shape](https://github.com/kerapace/kinographist/wiki/Sample-State-Shape)
+
+* [Backend Routes](https://github.com/kerapace/kinographist/wiki/Backend-Routes)
+
 [Visit the site!](#)
 
 ## Letterboxd
