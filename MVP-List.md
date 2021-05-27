@@ -30,5 +30,5 @@
 8. **(Bonus)** Allow users to follow other users and even other films.
    * Followed content syndicated to homepage
    * Follow class polymorphic to allow following of diverse types of content
-   * Expected durationg: 2 days
+   * Expected duration: 2 days
    
