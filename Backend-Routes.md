@@ -11,7 +11,7 @@
 * `CREATE /api/session` Logs in a user
 * `DELETE /api/session` Logs out a user
 ### `films`
-* `GET api/flims/:id` Returns all information associated with a specific film
+* `GET api/films/:id` Returns all information associated with a specific film
 * `POST api/films/` Initializes new page for a film, populating it with data from TMDb
 * `PATCH api/films/:id` Refreshes film information in database by loading from TMDb
 ### `reviews`
