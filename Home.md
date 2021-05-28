@@ -11,6 +11,9 @@ Kinographist is an attempt at cloning most of the base features of Letterboxd, a
 
 * [Backend Routes](https://github.com/kerapace/kinographist/wiki/Backend-Routes)
 
+* [Frontend Routes](https://github.com/kerapace/kinographist/wiki/Frontend-Routes)
+
+
 [Visit the site!](#)
 
 ## Letterboxd
