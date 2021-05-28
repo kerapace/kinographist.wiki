@@ -1,3 +1,7 @@
+# Kinographist
+
+Kinographist is an attempted clone of Letterboxd, a social film discovery site that lets users browse film information as well as rate and review their favorite films and collate them into lists.
+
 # MVP List
 
 ## 1. Hosting on Heroku (1 day, 06/01/2021)
