@@ -1,0 +1,36 @@
+
+# Frontend Routes
+* `/`
+	* `NavigationBar`
+	* `RecentActivity`
+* `/login`
+	* `SessionForm`
+* `/signup`
+	* `SessionForm`
+* `/films/new`
+	* `NewFilmForm`
+* `/films/:filmId`
+	* `RatingOptions`
+	* `FilmInfo`
+	* `ReviewDisplay`
+	* `FilmInfo`
+* `/films/:filmId/crew`
+	* `FilmInfo`
+* `/films/:filmId/details`
+	* `FilmInfo`
+* `/films/:filmId/genres`
+	* `FilmInfo`
+* `/user/:username`
+	* `UserTab`
+	* `FavoritesDisplay`
+	* `RecentActivityDisplay`
+	* `UserReviewsDisplay`
+* `/user/:username/films`
+	* `UserFilmsDisplay`
+* `/user/:username/reviews`
+	* `UserReviewsDisplay`
+* `/user/:username/film/:filmId/`
+	* `ReviewDisplay`
+	* `ReviewCommentsDisplay`
+* `user/:username/list/:listId`
+	* `UserFilmsDisplay`
