@@ -13,7 +13,6 @@
 	* `RatingOptions`
 	* `FilmInfo`
 	* `ReviewDisplay`
-	* `FilmInfo`
 * `/films/:filmId/crew`
 	* `FilmInfo`
 * `/films/:filmId/details`
